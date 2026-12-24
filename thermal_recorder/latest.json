@@ -1,0 +1,9 @@
+{
+  "app": "thermal_recorder",
+  "version": "v13-0.5",
+  "runtime": 3,
+  "date": "2026-12-24",
+  "notes": "New screen layout: update buttons moved to the Options menu at the top; larger camera picture; all controls visible without scrolling; large live temperature of every area; picture buttons for the area shape; state indicators.",
+  "file": "ROI_update_v13-0.5.zip",
+  "sha256": "a68d07c09bb69b5ef971607678c9d6892ee5184907b5ced510c3959af6b6fa09"
+}
